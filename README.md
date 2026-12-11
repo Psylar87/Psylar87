@@ -10,8 +10,6 @@ New to the programming thing but super excited!
     <a href="https://www.python.org/" target="blank" rel="nonreferrer" style="padding: 5px;"><img src="https://user-images.githubusercontent.com/25181517/183423507-c056a6f9-1ba8-4312-a350-19bcbc5a8697.png" width="36" height="36" alt="Python" /></a>
 </p>
 
-### Badges
-
 <b>My GitHub Stats</b>
 
 <a href="https://github.com/Psylar87"><img src="https://github-readme-stats.vercel.app/api?username=Psylar87&show_icons=true&hide=&count_private=true&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5" alt="Psylar87's GitHub stats"  /></a>
